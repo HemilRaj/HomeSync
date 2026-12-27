@@ -1,0 +1,23 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+python-dotenv
+alembic
+httpx
+pytest
+
+#What each dependency does
+# What each dependency does
+# Package	Purpose
+# FastAPI	Backend REST API
+# Uvicorn	Runs the API server
+# SQLAlchemy	Database ORM
+# psycopg	PostgreSQL connectivity
+# Pydantic Settings	Application configuration
+# python-dotenv	Loads environment variables
+# Alembic	Database migrations
+# HTTPX	HTTP requests to integrations
+# Pytest	Automated testing
